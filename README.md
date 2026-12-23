@@ -34,17 +34,6 @@
 | **Umum** | `R` | Ulang level cepat |
 | | `ESC` / `P` | Jeda (*pause*) |
 
-## Daftar Level
-
-1. **Level 1 — Triceratops**: Pengenalan gerak dasar, lompatan, menghancurkan batu, dan tombol berat.
-2. **Level 2 — Pterodactyl**: Pengenalan *double jump*, *glide* di atas lava, arus angin, dan sakelar tebing.
-3. **Level 3 — Co-op 1**: Dasar kerja sama dua pemain (hancurkan batu, tombol jembatan, tombol berat, dan checkpoint bersama).
-4. **Level 4 — Co-op 2 (Menantang)**: Duri, *moving platform*, arus angin, dan teka-teki dua tombol akhir secara bersamaan.
-5. **Level 5 — Co-op 3 (Sulit)**: Platform sempit serta mekanik menahan tombol agar partner bisa melintas.
-6. **Level 6 — Co-op 4 (Sangat Sulit)**: Tema gunung berapi dengan arus angin beratap, lompatan presisi, dan gerbang ganda.
-7. **Level 7 — Co-op 5 (Ekstrem)**: Level finale dengan jalur terpisah atas–bawah dan gerbang akhir yang membutuhkan 3 tombol wajib.
-
-
 ## Cara Menjalankan
 
 ### Versi Desktop Windows (Siap Main)
